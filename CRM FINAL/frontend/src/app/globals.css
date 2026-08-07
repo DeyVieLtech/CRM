@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 94%;
+    --foreground: 0 0% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+
+    --primary: 25 45% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 98%;
+    --secondary-foreground: 0 0% 20%;
+
+    --muted: 30 25% 87%;
+    --muted-foreground: 24 5% 40%;
+
+    --accent: 25 50% 93%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 4 43% 53%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 145 36% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 42 60% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    --info: 210 36% 54%;
+    --info-foreground: 0 0% 100%;
+
+    --border: 30 25% 87%;
+    --input: 30 25% 87%;
+    --ring: 25 45% 60%;
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Smooth page content fade-in */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-page-in {
+  animation: fadeIn 0.3s ease-out;
+}
